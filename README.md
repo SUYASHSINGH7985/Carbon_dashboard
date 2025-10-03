@@ -17,4 +17,4 @@ A modern React dashboard for managing user credits and certificates.
 
 ## Project Structure
 
-See the folder structure in the repository for details.
+a clean project structure will be followed
